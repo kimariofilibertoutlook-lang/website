@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+       <tittle>massawe hardware</tittle>
+        <style>
+          body { font-familly: Arial;
+               text-align: center;
+               background-color: #f4f4f4;}
+            product {bacground: white; padding:20px; magging:20px; border-radius:10px; display: inline-block; width: 250px}
+            button { bacground-color:green; color:white; padding: 10px; border: none;}
+            style>
+            >
+            1>Massawe hardware</h1>
+             >best building material in mpanda </p>
+            iv class="product">
+              <h3> cement<h3>
+              <h3>cement.jpg<h3>:
+              <p> price:tsh 15000</p>
+              <botton>order now</botton>
+                div>
+             iv class="product">
+                <h3>iron sheet</h3>
+                <p>price:tsh 30000</p>
+                <botton>order now</botton>
+                 div>
